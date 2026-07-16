@@ -1,0 +1,32 @@
+# Snowflake / Cortex Code local state (plans, caches, conversations)
+.snowflake/
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Local data / downloaded PDFs and rendered pages
+*.pdf
+*.png
+paged_pdf/
+paged_image/
+raw_pdf/
+data/
+tmp/
+
+# Secrets / credentials (never commit)
+connections.toml
+config.toml
+*.pem
+*.p8
+.env
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
